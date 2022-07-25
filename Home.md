@@ -11,7 +11,7 @@ There are two versions of this app
 * A version of the app built with `Python and Flask` 
 * A version of the app built with `Next.js`
 
-The next.js version does not have the functionality to check it a page exists and can only create pages
+The next.js version does not have the functionality to check it a page exists and can only create pages.
 The Python & Flask version takes it further by adding extra functionality: checking if a page already exists and updating it with the appropriate content. 
 
 ##  Getting Started
