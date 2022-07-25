@@ -1,5 +1,5 @@
 # Welcome to the PageGen 
-This readme serves as documentation for the  Custom Shopify app that creates a page in a Shopify store.
+This wiki serves as documentation for the  Custom Shopify app that creates a page in a Shopify store.
 This going to serve as a general information page for the Python and next.js apps and will cover the installation of the python application. 
 
 It works by calling the Shopify `Creates a page` endpoint, the update page api.
